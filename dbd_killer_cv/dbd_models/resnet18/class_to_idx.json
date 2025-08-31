@@ -1,0 +1,14 @@
+{
+  "animatronic": 0,
+  "blight": 1,
+  "doctor": 2,
+  "ghoul": 3,
+  "leatherface": 4,
+  "legion": 5,
+  "pig": 6,
+  "plague": 7,
+  "spirit": 8,
+  "unknown": 9,
+  "wesker": 10,
+  "wraith": 11
+}

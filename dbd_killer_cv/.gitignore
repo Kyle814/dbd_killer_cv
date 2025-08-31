@@ -1,0 +1,7 @@
+*.pt
+*.pth
+*.bin
+
+# Ignore model directories (optional, depending on your structure)
+dbd_models/**/best*
+dbd_models/**/last*
